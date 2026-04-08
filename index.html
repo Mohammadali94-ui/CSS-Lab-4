@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NHL Atlantic Division Standings</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main>
+    <h1>NHL Atlantic Division Standings</h1>
+
+    <table id="standings">
+      <thead>
+        <tr>
+          <th>Team</th>
+          <th data-sort-method="number">GP</th>
+          <th data-sort-method="number">W</th>
+          <th data-sort-method="number">L</th>
+          <th data-sort-method="number">OTL</th>
+          <th data-sort-method="number">PTS</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr><td>Boston Bruins</td><td>82</td><td>47</td><td>20</td><td>15</td><td>109</td></tr>
+        <tr><td>Toronto Maple Leafs</td><td>82</td><td>46</td><td>24</td><td>12</td><td>104</td></tr>
+        <tr><td>Florida Panthers</td><td>82</td><td>44</td><td>26</td><td>12</td><td>100</td></tr>
+        <tr><td>Tampa Bay Lightning</td><td>82</td><td>43</td><td>27</td><td>12</td><td>98</td></tr>
+        <tr><td>Detroit Red Wings</td><td>82</td><td>41</td><td>30</td><td>11</td><td>93</td></tr>
+        <tr><td>Buffalo Sabres</td><td>82</td><td>38</td><td>32</td><td>12</td><td>88</td></tr>
+        <tr><td>Ottawa Senators</td><td>82</td><td>36</td><td>35</td><td>11</td><td>83</td></tr>
+        <tr><td>Montreal Canadiens</td><td>82</td><td>30</td><td>40</td><td>12</td><td>72</td></tr>
+      </tbody>
+    </table>
+  </main>
+
+  <!-- Tablesort -->
+  <script src="https://unpkg.com/tablesort@5.3.0/dist/tablesort.min.js"></script>
+  <script src="https://unpkg.com/tablesort@5.3.0/dist/sorts/tablesort.number.min.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
